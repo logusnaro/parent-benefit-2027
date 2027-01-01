@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연말정산 출산, 보육 세액공제 계산기 (2026년 vs 2027년 출생 비교) | 2027 부모, 다자녀 지원금 허브</title>
+<meta name="description" content="자녀 수, 출생 연도(2026년 출생은 출산, 입양 세액공제 적용, 2027년 출생은 폐지), 산후조리원 비용을 입력하면 연말정산 출산, 입양 세액공제와 자녀세액공제, 산후조리원 의료비 세액공제 예상액을 바로 계산합니다. 국세청 공식 출처 안내.">
+<link rel="canonical" href="https://logusnaro.github.io/parent-benefit-2027/calculators/tax-deduction-calc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2027 부모, 다자녀 지원금 허브">
+<meta property="og:title" content="연말정산 출산, 보육 세액공제 계산기 (2026년 vs 2027년 출생 비교)">
+<meta property="og:description" content="자녀 수와 출생 연도, 산후조리원 비용을 입력하면 출산, 입양 세액공제, 자녀세액공제, 산후조리원 의료비 세액공제 예상액을 바로 계산합니다.">
+<meta property="og:url" content="https://logusnaro.github.io/parent-benefit-2027/calculators/tax-deduction-calc.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="2027 부모, 다자녀 지원금 허브 RSS" href="../feed.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://logusnaro.github.io/parent-benefit-2027/" },
+    { "@type": "ListItem", "position": 2, "name": "계산기", "item": "https://logusnaro.github.io/parent-benefit-2027/#calculator" },
+    { "@type": "ListItem", "position": 3, "name": "연말정산 출산, 보육 세액공제 계산기", "item": "https://logusnaro.github.io/parent-benefit-2027/calculators/tax-deduction-calc.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "연말정산 출산, 보육 세액공제 계산기",
+  "url": "https://logusnaro.github.io/parent-benefit-2027/calculators/tax-deduction-calc.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "ko-KR",
+  "description": "자녀 수, 이번 출산 자녀의 출생 연도, 산후조리원 비용을 입력하면 출산, 입양 세액공제(2027년 출생아부터 폐지), 자녀세액공제, 산후조리원 의료비 세액공제 예상액을 계산하는 무료 계산기입니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2027년에 태어난 아이도 출산 세액공제를 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 2027년 1월 1일 이후 출생하거나 입양 신고한 자녀부터는 출산, 입양 세액공제가 폐지되어 0원입니다. 2026년 12월 31일까지 출산하거나 입양 신고한 자녀만 2027년 초 연말정산에서 종전 공제(첫째 30만원, 둘째 50만원, 셋째 이상 70만원)를 받습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "산후조리원 비용은 얼마까지 세액공제 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "산후조리원 비용은 출산 1회당 200만원 한도로 의료비 세액공제 대상입니다. 총급여의 3%를 넘는 의료비에 15%를 세액공제하므로 최대 30만원(지방소득세 포함 약 33만원)을 줄일 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "자녀세액공제 금액은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "자녀세액공제는 1명 25만원, 2명 55만원, 3명 이상은 55만원에 2명을 초과하는 1명당 40만원을 더합니다. 3명 95만원, 4명 135만원, 5명 175만원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 귀속 자녀세액공제 나이 기준은 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 귀속은 9세 이상, 2027년 귀속은 10세 이상입니다. 다만 2017년 1월 1일부터 12월 31일 사이에 태어난 자녀는 이 연령 특례를 적용하지 않고 13세 이상부터 받으므로, 2026년과 2027년 모두 사실상 2016년 12월 31일 이전 출생 자녀가 대상입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "의료비 세액공제 3% 문턱은 어떻게 적용되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "총급여의 3%를 초과하는 의료비에 15%를 세액공제합니다. 산후조리원 비용은 200만원 한도로 의료비에 포함되며, 6세 이하 자녀와 본인의 의료비는 한도가 없고 그 밖의 부양가족은 연 700만원 한도입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "자녀 기본공제는 세액공제인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 자녀 기본공제는 1명당 연 150만원을 종합소득금액에서 빼 주는 소득공제입니다. 세액공제와 별도이며, 자녀를 기본공제 대상자로 올린 부부 중 한 명만 받습니다." }
+    }
+  ]
+}
+</script>
+<style>
+  .calc-form input[type="number"] {
+    width: 100%; padding: 12px 52px 12px 14px; font-size: 17px; font-weight: 700; color: var(--ink);
+    border: 1.5px solid var(--line); border-radius: 12px; font-family: inherit; line-height: 1.4; min-height: 48px; background: #fff;
+  }
+  .calc-form input[type="number"]:focus-visible { outline: 3px solid rgba(31, 95, 191, 0.35); outline-offset: 2px; }
+  .input-unit { position: relative; }
+  .input-unit .unit { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 14.5px; font-weight: 700; color: var(--muted); pointer-events: none; }
+  .calc-note { font-size: 13.5px; color: var(--muted); margin: 6px 0 0; line-height: 1.55; }
+  .calc-extra { border: 1.5px dashed var(--line); border-radius: 12px; padding: 12px 14px; background: #fbfcfe; }
+  .calc-extra summary { cursor: pointer; font-weight: 700; color: var(--navy); font-size: 15px; }
+  .calc-extra .form-row { margin-top: 12px; }
+  .calc-page-head h1 { font-size: clamp(26px, 3.8vw, 38px); line-height: 1.28; letter-spacing: -0.03em; margin: 6px 0 10px; color: var(--navy); }
+  .calc-page-head .lede { font-size: 17.5px; color: #35475e; margin: 0; }
+  .calc-shell { margin-top: 18px; }
+  .post-section { max-width: 860px; margin: 34px auto 0; }
+  .post-section h2 { font-size: clamp(21px, 2.6vw, 26px); line-height: 1.35; letter-spacing: -0.025em; color: var(--navy); margin: 30px 0 12px; }
+  .post-section p { margin: 0 0 14px; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <span class="brand-mark" aria-hidden="true">27</span>
+      <span>2027 부모, 다자녀 지원금 허브<small>공식 발표 기준으로 정리한 지원금 가이드</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a class="nav-cta" href="../#calculator">지원금 계산기</a>
+      <a href="parental-leave-calc.html">육아휴직 계산기</a>
+      <a href="tax-deduction-calc.html" aria-current="page">연말정산 계산기</a>
+      <a href="../posts/2027-parent-benefits-overview.html">출산, 양육 지원금</a>
+      <a href="../posts/parental-leave-pay-2027.html">육아휴직</a>
+      <a href="../posts/tax-deduction-baby-2027.html">연말정산</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap article-wrap">
+    <nav class="breadcrumb" aria-label="현재 위치">
+      <ol>
+        <li><a href="../">홈</a></li>
+        <li><a href="../#calculator">계산기</a></li>
+        <li aria-current="page">연말정산 출산, 보육 세액공제 계산기</li>
+      </ol>
+    </nav>
+
+    <div class="calc-page-head">
+      <span class="badge info">계산기 | 연말정산</span>
+      <h1>연말정산 출산, 보육 세액공제 계산기</h1>
+      <p class="lede">자녀 수와 이번 출산 자녀의 출생 연도(2026년은 출산, 입양 세액공제 적용, 2027년은 폐지), 산후조리원 비용을 입력하면 출산, 입양 세액공제와 자녀세액공제, 산후조리원 의료비 세액공제 예상액을 바로 계산합니다.</p>
+    </div>
+
+    <div class="calc-shell">
+      <div class="calc-head">
+        <div>
+          <h2>예상 세액공제 계산하기</h2>
+          <p>값을 바꾸면 결과가 바로 업데이트됩니다. 입력한 정보는 서버로 전송되지 않고 이 브라우저 안에서만 계산됩니다.</p>
+        </div>
+        <span class="badge">무료 | 서버 저장 없음 | 기준일 2026.12.30</span>
+      </div>
+      <div class="calc-body">
+        <form class="calc-form" id="tax-form" novalidate>
+          <fieldset class="field">
+            <legend class="field-label">이번 출산 자녀의 출생 연도</legend>
+            <div class="seg">
+              <input type="radio" id="tx-year-2026" name="birth-year" value="2026" checked>
+              <label for="tx-year-2026">2026년 출생 (2026년 귀속)</label>
+              <input type="radio" id="tx-year-2027" name="birth-year" value="2027">
+              <label for="tx-year-2027">2027년 출생 (세액공제 폐지)</label>
+            </div>
+            <p class="calc-note">2026년생은 2027년 1~2월 연말정산에서 출산, 입양 세액공제를 받고, 2027년 1월 1일 이후 출생아부터는 이 공제가 폐지됩니다.</p>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="tx-children">자녀 수 <span class="hint">이번 출산 포함</span></label>
+              <select id="tx-children" name="children">
+                <option value="1" selected>1명 (첫째)</option>
+                <option value="2">2명 (둘째)</option>
+                <option value="3">3명 (셋째)</option>
+                <option value="4">4명 (넷째)</option>
+                <option value="5">5명 이상</option>
+              </select>
+              <p class="calc-note">출산, 입양 세액공제는 첫째 30만원, 둘째 50만원, 셋째 이상 70만원입니다.</p>
+            </div>
+            <div class="field">
+              <label for="tx-eligible">자녀세액공제 대상 자녀 수 <span class="hint">이번 출산 제외</span></label>
+              <select id="tx-eligible" name="eligible">
+                <option value="0" selected>0명 (자녀세액공제 없음)</option>
+              </select>
+              <p class="calc-note">2026년 귀속 9세 이상, 즉 2016년 12월 31일 이전 출생 자녀가 대상입니다. 2017년생은 13세부터 적용하는 특례로 제외됩니다.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="tx-postpartum">산후조리원 비용 <span class="hint">출산 1회당 200만원 한도</span></label>
+            <div class="input-unit">
+              <input type="number" id="tx-postpartum" name="postpartum" value="200" min="0" max="3000" step="10" inputmode="numeric">
+              <span class="unit">만원</span>
+            </div>
+            <p class="calc-note">모자보건법에 따른 산후조리원에 지급한 비용이 의료비 세액공제 대상입니다. 200만원을 넘으면 200만원까지만 반영합니다.</p>
+          </div>
+
+          <details class="calc-extra">
+            <summary>선택 입력: 총급여와 기타 의료비 (3% 문턱 계산용)</summary>
+            <div class="form-row">
+              <div class="field">
+                <label for="tx-salary">총급여</label>
+                <div class="input-unit">
+                  <input type="number" id="tx-salary" name="salary" value="5000" min="0" max="50000" step="100" inputmode="numeric">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="tx-medical">기타 의료비 <span class="hint">선택</span></label>
+                <div class="input-unit">
+                  <input type="number" id="tx-medical" name="medical" value="0" min="0" max="10000" step="10" inputmode="numeric">
+                  <span class="unit">만원</span>
+                </div>
+              </div>
+            </div>
+            <p class="calc-note">총급여의 3%를 넘는 의료비에 15%를 세액공제합니다. 총급여 5,000만원이면 문턱은 150만원입니다. 6세 이하 자녀 의료비 등 다른 의료비가 있으면 함께 입력해 보세요.</p>
+          </details>
+
+          <div class="calc-actions">
+            <button type="submit" class="btn btn-primary">예상 세액공제 계산하기</button>
+            <span class="small">값을 바꾸면 결과가 자동으로 업데이트됩니다.</span>
+          </div>
+        </form>
+
+        <div class="calc-result" id="tax-result" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="post-section">
+      <h2 id="table">2026년 귀속과 2027년 이후 비교</h2>
+      <div class="table-wrap">
+        <table class="data">
+          <caption>국세청 연말정산 안내, 소득세법(법률 제22151호, 2026.12.22 공포) 기준</caption>
+          <thead>
+            <tr><th scope="col">구분</th><th scope="col">2026년 귀속 (2027년 1~2월 정산)</th><th scope="col">2027년 이후</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">출산, 입양 세액공제</th><td>첫째 30만원, 둘째 50만원, 셋째 이상 70만원</td><td class="hl">폐지 (2027.1.1 이후 출생, 입양분부터 0원)</td></tr>
+            <tr><th scope="row">자녀세액공제 (자녀 수)</th><td>9세 이상 자녀: 1명 25만, 2명 55만, 3명 이상 95만원부터</td><td>10세 이상 기준, 금액은 유지 (2017년생 특례)</td></tr>
+            <tr><th scope="row">자녀 기본공제</th><td>1명당 연 150만원 (소득공제)</td><td>유지</td></tr>
+            <tr><th scope="row">산후조리원 의료비</th><td>출산 1회당 200만원 한도, 의료비 세액공제 15%</td><td>유지</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="examples">계산 예시</h2>
+      <p>총급여 5,000만원(의료비 문턱 150만원)인 근로자가 2026년 둘째를 출산하고, 산후조리원비 250만원을 냈으며, 첫째가 2015년생이라고 가정해 보겠습니다.</p>
+      <div class="table-wrap">
+        <table class="data">
+          <caption>단순 예시, 단위: 만원, 지방소득세 제외</caption>
+          <thead>
+            <tr><th scope="col">항목</th><th scope="col">계산</th><th scope="col">세액공제</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">출산, 입양 세액공제</th><td>2026년 둘째 출산</td><td class="num">50</td></tr>
+            <tr><th scope="row">자녀세액공제</th><td>2026년 귀속 9세 이상 1명 (첫째)</td><td class="num">25</td></tr>
+            <tr><th scope="row">의료비 세액공제</th><td>산후조리원 250만원 중 200만원 반영, 200 - 문턱 150 = 50 x 15%</td><td class="num">7.5</td></tr>
+            <tr class="hl"><th scope="row">합계</th><td>지방소득세 포함 환급 효과 약 8.3만원 추가 (합계 90.8만원)</td><td class="num"><strong>82.5</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">같은 조건에서 아이가 2027년 1월 1일 이후에 태어났다면 출산, 입양 세액공제는 0원이 됩니다. 대신 2027년 출생아부터는 아이맞이지원금이 지급될 예정입니다.</p>
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq">
+        <details open>
+          <summary>2027년에 태어난 아이도 출산 세액공제를 받을 수 있나요?</summary>
+          <div class="answer"><p>아니요. 2027년 1월 1일 이후 출생하거나 입양 신고한 자녀부터는 출산, 입양 세액공제가 폐지되어 0원입니다. 2026년 12월 31일까지 출산하거나 입양 신고한 자녀만 2027년 초 연말정산에서 종전 공제(첫째 30만원, 둘째 50만원, 셋째 이상 70만원)를 받습니다.</p></div>
+        </details>
+        <details>
+          <summary>산후조리원 비용은 얼마까지 세액공제 받나요?</summary>
+          <div class="answer"><p>산후조리원 비용은 출산 1회당 200만원 한도로 의료비 세액공제 대상입니다. 총급여의 3%를 넘는 의료비에 15%를 세액공제하므로 최대 30만원(지방소득세 포함 약 33만원)을 줄일 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>자녀세액공제 금액은 얼마인가요?</summary>
+          <div class="answer"><p>자녀세액공제는 1명 25만원, 2명 55만원, 3명 이상은 55만원에 2명을 초과하는 1명당 40만원을 더합니다. 3명 95만원, 4명 135만원, 5명 175만원입니다.</p></div>
+        </details>
+        <details>
+          <summary>2027년 귀속 자녀세액공제 나이 기준은 어떻게 되나요?</summary>
+          <div class="answer"><p>2026년 귀속은 9세 이상, 2027년 귀속은 10세 이상입니다. 다만 2017년 1월 1일부터 12월 31일 사이에 태어난 자녀는 이 연령 특례를 적용하지 않고 13세 이상부터 받으므로, 2026년과 2027년 모두 사실상 2016년 12월 31일 이전 출생 자녀가 대상입니다.</p></div>
+        </details>
+        <details>
+          <summary>의료비 세액공제 3% 문턱은 어떻게 적용되나요?</summary>
+          <div class="answer"><p>총급여의 3%를 초과하는 의료비에 15%를 세액공제합니다. 산후조리원 비용은 200만원 한도로 의료비에 포함되며, 6세 이하 자녀와 본인의 의료비는 한도가 없고 그 밖의 부양가족은 연 700만원 한도입니다.</p></div>
+        </details>
+        <details>
+          <summary>자녀 기본공제는 세액공제인가요?</summary>
+          <div class="answer"><p>아니요. 자녀 기본공제는 1명당 연 150만원을 종합소득금액에서 빼 주는 소득공제입니다. 세액공제와 별도이며, 자녀를 기본공제 대상자로 올린 부부 중 한 명만 받습니다.</p></div>
+        </details>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h3>2027년 출생아부터 달라지는 세제 혜택</h3>
+          <p>출산, 입양 세액공제가 폐지되고 아이맞이지원금이 지급됩니다. 전체 내용을 가이드에서 확인하세요.</p>
+        </div>
+        <a class="btn" href="../posts/tax-deduction-baby-2027.html">연말정산 가이드 보기</a>
+      </div>
+
+      <section class="related">
+        <h2>이어서 읽으면 좋은 글</h2>
+        <div class="related-grid">
+          <a href="../posts/tax-deduction-baby-2027.html"><span class="r-k">가이드 05</span><span class="r-t">연말정산 출산, 보육 세액공제 &amp; 산후조리원 의료비 공제 정리</span></a>
+          <a href="../posts/yearend-tax-dual-income-2027.html"><span class="r-k">가이드 06</span><span class="r-t">2026년 귀속 연말정산 일정과 맞벌이 부부 자녀공제, 의료비 몰아주기</span></a>
+          <a href="parental-leave-calc.html"><span class="r-k">계산기</span><span class="r-t">2027 육아휴직 급여 계산기</span></a>
+          <a href="../posts/2027-parent-benefits-overview.html"><span class="r-k">가이드 01</span><span class="r-t">2027년 출산, 육아 지원금 총정리</span></a>
+        </div>
+      </section>
+
+      <div class="source-box">
+        <h2>출처와 확인처</h2>
+        <p class="stamp">기준일 2026년 12월 30일. 아래 자료를 직접 확인해 정리했습니다.</p>
+        <ul class="source-list">
+          <li>국세청, <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239095&amp;mi=2304" target="_blank" rel="noopener">연말정산 종합 안내 (출산세액공제, 자녀세액공제)</a></li>
+          <li>국세청, <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7874&amp;mi=2304" target="_blank" rel="noopener">연말정산 종합 안내 (의료비 세액공제)</a></li>
+          <li>국가법령정보센터, <a href="https://www.law.go.kr/LSW/lsRvsRsnListP.do?chrClsCd=010102&amp;lsId=001565" target="_blank" rel="noopener">소득세법 개정 (법률 제22151호, 2026.12.22 공포, 2027.1.1 시행)</a></li>
+          <li>국가법령정보센터, <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?chrClsCd=010202&amp;lsRvsGubun=Doc&amp;lsiSeq=285523" target="_blank" rel="noopener">소득세법 개정 (법률 제21548호, 2026.4.21 공포, 자녀세액공제 연령기준 특례와 2017년생 특례)</a></li>
+          <li>국가법령정보센터, <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1032588711" target="_blank" rel="noopener">소득세법 시행령 제118조의5 (산후조리원 200만원 한도)</a></li>
+          <li>국세청 홈택스 <a href="https://hometax.go.kr" target="_blank" rel="noopener">연말정산 미리보기</a>, 국세청 상담센터 126</li>
+        </ul>
+      </div>
+
+      <aside class="notice notice-bottom" style="margin-top:20px">
+        <p><strong>안내:</strong> 이 계산기는 공개된 공식 자료를 바탕으로 한 참고용 추정 도구이며, 세법 개정에 따라 내용이 달라질 수 있습니다. 개인의 공제 가능 여부와 금액은 국세청 홈택스와 회사 인사팀, 세무 전문가의 확인을 받으세요.</p>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="foot-brand">2027 부모, 다자녀 지원금 허브</p>
+        <p>출산, 양육 지원금과 다자녀 혜택을 정부 공식 발표 기준으로 정리하고, 우리집 예상 지원금을 계산해 볼 수 있는 무료 정보 사이트입니다. 기준일 2026년 12월 30일.</p>
+        <p>이 사이트는 정부, 지방자치단체와 무관하며, 법령과 시행령 개정에 따라 내용이 달라질 수 있습니다.</p>
+      </div>
+      <div>
+        <ul>
+          <li><a href="../index.html#calculator">2027 우리집 예상 지원금 계산기</a></li>
+          <li><a href="parental-leave-calc.html">2027 육아휴직 급여 계산기</a></li>
+          <li><a href="tax-deduction-calc.html">연말정산 출산, 보육 세액공제 계산기</a></li>
+          <li><a href="../posts/tax-deduction-baby-2027.html">연말정산 출산, 보육 세액공제 정리</a></li>
+          <li><a href="../index.html#guides">가이드 전체 보기</a>, <a href="../feed.xml">RSS 피드</a>, <a href="../sitemap.xml">사이트맵</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <a href="../about.html">사이트 소개</a>
+      <span class="sep" aria-hidden="true">|</span>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <span class="sep" aria-hidden="true">|</span>
+      <a href="../contact.html">문의 및 정정 요청</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/tax-deduction-calc.js" defer></script>
+</body>
+</html>
